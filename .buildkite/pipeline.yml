@@ -1,0 +1,6 @@
+steps:
+  - label: "Playwright Tests"
+    command:
+      - "npm install"
+      - "npx playwright install"
+      - "npx playwright test"
